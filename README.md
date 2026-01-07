@@ -10,9 +10,15 @@
   <a href="https://discord.comma.ai">Discord</a>
   <span> · </span>
   <a href="https://x.com/comma_ai">X</a>
-</h3>
+</h3></div>
 
-</div>
+# My Submission - O. Aiken
+
+<a href="./report.html">report.html</a> beats the benchmark tuned PID controller by 33% use a tube-MPC with 2-DOF and optimization approach.  I have submitted to Comma the controller itself a few months back and ... crickets.  There are many failed approaches in the controllers folder that are interesting to examine.  My guess is that new vehicles with encrypted bus, fog the future for this approach. 
+
+Does all this inspire confidence is autonomous vehicles ?  hmmm... 
+
+# From Comma.ai
 
 Machine learning models can drive cars, paint beautiful pictures and write passable rap. But they famously suck at doing low level controls. Your goal is to write a good controller. This repo contains a model that simulates the lateral movement of a car, given steering commands. The goal is to drive this "car" well for a given desired trajectory.
 
